@@ -1,7 +1,7 @@
 # Tugas Besar Pengantar Kecerdasan Buatan 
 # Kelas D
 # 1. Derren Yip Daniel - 250713217
-# 2. [Nama lengkap] - [NPM]
+# 2. Tristan Hengtie Linardi - 250713174 
 
 
 """Tic-Tac-Toe 5x5 di konsol. Empat bidak segaris memenangkan permainan."""
