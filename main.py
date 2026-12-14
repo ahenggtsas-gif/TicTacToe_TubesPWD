@@ -198,7 +198,7 @@ class TicTacToe(TwoPlayerGame):
 
 
 # =====================================================================
-# 4. ANTARMUKA PENGGUNA, MENU & ALUR PERMAINAN
+# 4. MENU & ALUR PERMAINAN
 # =====================================================================
 
 def choose_option(title, options):
@@ -280,7 +280,7 @@ def start_game(human_first):
         choice = choose_option("Algoritma Player 2", ["Negamax", "SSS"])
         opponent = (Negamax, SSS)[choice]
     else:
-        # Mode AI vs AI: sesuai ketentuan, Player 1 = Negamax dan Player 2 = SSS
+        # Mode AI vs AI: Player 1 = Negamax dan Player 2 = SSS
         opponent = SSS
 
     level, depth = choose_difficulty()
